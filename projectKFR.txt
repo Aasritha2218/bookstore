@@ -1,0 +1,14 @@
+project Name: OnlineBookstore
+project Features:
+User Side/Client side:
+Browse books by category
+Search for books
+View book details
+Add to cart 
+Place order
+
+
+Admin Side:
+Manage books (CRUD)
+View order
+View sales analytics (total sales, revenue, top-selling books)
